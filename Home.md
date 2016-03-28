@@ -1,5 +1,4 @@
-Assignment Two --
+Assignment Two:
 For this assignment we were tasked to build an application without using basic libraries such as string. In order to complete this assignment a node based stack needed to be built, which you will see as what I have labeled as "Jenga" for the stack and "JengaBrick" for the node. The way a node based stack works makes it so that if a node is deleted in the middle, everything before it will come crashing down, as each node stores a pointer to the previous node.
 
 In order to solve the maze, the "Snake" must step through it with an order of operation, favoring down and to the right, as that is the direction of the exit. Once it sees that it has hit a dead end, it starts deleting nodes that it has placed every step until it sees another possible movement. This will eventually solve the maze with the route mapped through nodes, as when the snake reaches the end, only the nodes from the true path remain.
-//
